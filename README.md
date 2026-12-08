@@ -42,8 +42,8 @@ Ce qui est important pour ce public : Découvrir une nouvelle histoire en lien a
     - Son désir (ce qu'il veut) : protéger le peuple de Zaun
     - Son besoin (ce qu'il lui faut) : trouver une raison de vivre
     - Son évolution : son envie de protéger les siens n'a pas changé mais les méthodes pour y arriver ont drastiquement changé (du pacifisme à l'envie de se battre)
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : À Zaun, deux mois avant le riot du pont
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : 
 
 ### En quoi le concept répond aux attentes du public
 
